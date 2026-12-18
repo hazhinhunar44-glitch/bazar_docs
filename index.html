@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bazar theme documentation</title>
+<meta name="description" content="How to set up and customize the Bazar Shopify theme: theme settings, header and menus, homepage sections, product pages, filters, cart and FAQ.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">Bazar <small>Theme documentation</small></a>
+  <nav aria-label="Site"><a href="index.html">Documentation</a><a href="support.html">Support</a></nav>
+</header>
+
+<div class="wrap">
+<aside>
+  <nav aria-label="On this page">
+    <ol>
+      <li><a href="#start">Getting started</a></li>
+      <li><a href="#settings">Theme settings</a></li>
+      <li><a href="#header">Header and menus</a></li>
+      <li><a href="#home">Homepage sections</a></li>
+      <li><a href="#product">Product pages</a></li>
+      <li><a href="#collection">Collections and filters</a></li>
+      <li><a href="#cart">Cart</a></li>
+      <li><a href="#footer">Footer</a></li>
+      <li><a href="#other">Other pages</a></li>
+      <li><a href="#rtl">Right-to-left languages</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#code">Editing theme code</a></li>
+      <li><a href="#support">Support policy</a></li>
+      <li><a href="#releases">Release notes</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main id="content">
+<p class="eyebrow">Version 1.0.0</p>
+<h1>Bazar theme documentation</h1>
+<p class="lead">Bazar is a calm, editorial theme for fashion and apparel boutiques with a small, carefully chosen catalog. This guide explains every setting so you can set up your store without touching code.</p>
+
+<h2 id="start">Getting started</h2>
+<h3>Add the theme to your store</h3>
+<ol>
+  <li>In your Shopify admin, go to <span class="ui">Online Store &gt; Themes</span>.</li>
+  <li>Add Bazar from the Shopify Theme Store. It appears in your theme library.</li>
+  <li>Click <span class="ui">Customize</span> to open the theme editor and set things up before you publish.</li>
+  <li>When you are happy with it, click <span class="ui">Publish</span>.</li>
+</ol>
+<div class="note"><strong>Before you start</strong>Images from the demo store are not copied to your store. Add your own product photos and banner images in the theme editor.</div>
+
+<h3>Recommended first steps</h3>
+<ol>
+  <li>Upload your logo in <span class="ui">Header &gt; Logo</span>.</li>
+  <li>Choose your colors and fonts in <span class="ui">Theme settings</span>.</li>
+  <li>Create your main menu in <span class="ui">Online Store &gt; Navigation</span> and select it in <span class="ui">Header &gt; Menu</span>.</li>
+  <li>Add your banner image in the <span class="ui">Image banner</span> section on the homepage.</li>
+  <li>Pick the collections to show in the <span class="ui">Collection list</span> and <span class="ui">Featured collection</span> sections.</li>
+</ol>
+
+<h2 id="settings">Theme settings</h2>
+<p>Open the theme editor and click the gear icon (<span class="ui">Theme settings</span>).</p>
+
+<h3>Colors</h3>
+<table>
+  <thead><tr><th>Setting</th><th>What it changes</th></tr></thead>
+  <tbody>
+    <tr><td>Background</td><td>The main page background.</td></tr>
+    <tr><td>Text</td><td>Headings and body text.</td></tr>
+    <tr><td>Section background (alternate)</td><td>The background of sections where <span class="ui">Alternate background</span> is turned on.</td></tr>
+    <tr><td>Text on alternate background</td><td>Text inside those sections.</td></tr>
+    <tr><td>Buttons and accent</td><td>Button background and other accents.</td></tr>
+    <tr><td>Button text</td><td>Text on buttons.</td></tr>
+    <tr><td>Highlight (details, eyebrows)</td><td>Small labels above headings and decorative details. On light backgrounds the theme darkens this color automatically so the text stays readable.</td></tr>
+    <tr><td>Sale price</td><td>The color of reduced prices.</td></tr>
+  </tbody>
+</table>
+
+<h3>Typography</h3>
+<table>
+  <thead><tr><th>Setting</th><th>What it changes</th></tr></thead>
+  <tbody>
+    <tr><td>Headings font</td><td>The font for headings. Choose any font from the Shopify font library.</td></tr>
+    <tr><td>Body font</td><td>The font for body text, buttons and menus.</td></tr>
+    <tr><td>Text size</td><td>Scales all text up or down, in percent.</td></tr>
+  </tbody>
+</table>
+
+<h3>Layout</h3>
+<table>
+  <thead><tr><th>Setting</th><th>What it changes</th></tr></thead>
+  <tbody>
+    <tr><td>Page width</td><td>The maximum width of page content, in pixels.</td></tr>
+    <tr><td>Corner radius</td><td>Rounds the corners of buttons, inputs and images. Set to 0 for sharp corners.</td></tr>
+    <tr><td>Text direction</td><td><span class="ui">Automatic (by language)</span>, <span class="ui">Left to right</span> or <span class="ui">Right to left</span>. See <a href="#rtl">Right-to-left languages</a>.</td></tr>
+    <tr><td>Reveal sections on scroll</td><td>Sections fade in gently as customers scroll. Customers who have turned on reduced motion on their device never see the animation.</td></tr>
+  </tbody>
+</table>
+
+<h3>Products</h3>
+<table>
+  <thead><tr><th>Setting</th><th>What it changes</th></tr></thead>
+  <tbody>
+    <tr><td>When a product is added to the cart</td><td><span class="ui">Open the cart drawer</span> or <span class="ui">Go to the cart page</span>.</td></tr>
+    <tr><td>Product image shape</td><td><span class="ui">Square</span>, <span class="ui">Portrait</span> or <span class="ui">Original</span>, for product cards across the store.</td></tr>
+    <tr><td>Show vendor</td><td>Shows the product vendor on product cards.</td></tr>
+    <tr><td>Show second image on hover</td><td>On desktop, shows the product's second image when the pointer is over a product card.</td></tr>
+  </tbody>
+</table>
+
+<h3>Social media</h3>
+<p>Add links for <span class="ui">Instagram link</span>, <span class="ui">Facebook link</span> and <span class="ui">TikTok link</span>. They appear in the footer's <span class="ui">Social links</span> block. A social links block with no links filled in is hidden.</p>
+<p><span class="ui">WhatsApp number</span>: enter the number in international format without the plus sign, for example <code>9647501234567</code>. It is used by the floating WhatsApp button in the footer and the <span class="ui">Order on WhatsApp</span> button on product pages.</p>
+
+<h3>Favicon</h3>
+<p><span class="ui">Favicon image</span>: the small icon in the browser tab. Use a square image, 32 x 32px.</p>
+
+<h2 id="header">Header and menus</h2>
+<table>
+  <thead><tr><th>Setting</th><th>What it changes</th></tr></thead>
+  <tbody>
+    <tr><td>Logo</td><td>Your logo image. Without one, your store name is shown as text.</td></tr>
+    <tr><td>Logo width</td><td>The width of the logo on desktop.</td></tr>
+    <tr><td>Logo position</td><td><span class="ui">Center</span> (between the menu and the icons) or <span class="ui">Start</span> (on the left).</td></tr>
+    <tr><td>Menu</td><td>The menu shown in the header and in the mobile menu.</td></tr>
+    <tr><td>Customer account menu</td><td>The menu shown to signed-in customers.</td></tr>
+    <tr><td>Show country/region selector in mobile menu</td><td>Lets customers change country and currency from the mobile menu.</td></tr>
+    <tr><td>Show language selector in mobile menu</td><td>Lets customers change language from the mobile menu.</td></tr>
+    <tr><td>Stick to top when scrolling</td><td>Keeps the header visible while customers scroll.</td></tr>
+  </tbody>
+</table>
+<h3>Drop-down menus</h3>
+<p>Menus can have up to three levels. In <span class="ui">Online Store &gt; Navigation</span>, drag a menu item under another item to nest it. A top-level item with nested items opens a drop-down on desktop and expands in the mobile menu.</p>
+<div class="note"><strong>Tip</strong>Keep the top level to about four or five short items so the menu stays on one line on smaller laptop screens.</div>
+<h3>Search</h3>
+<p>The search icon opens a search field with suggestions for products, collections, pages and articles as customers type.</p>
+<h3>Announcement bar</h3>
+<p>The <span class="ui">Announcement bar</span> section above the header has a <span class="ui">Text</span> and an optional <span class="ui">Link</span>.</p>
+
+<h2 id="home">Homepage sections</h2>
+<p>Click <span class="ui">Add section</span> in the theme editor to add any of these sections to the homepage or other pages. Most sections have <span class="ui">Alternate background</span>, <span class="ui">Top padding</span> and <span class="ui">Bottom padding</span> settings.</p>
+<table>
+  <thead><tr><th>Section</th><th>What it does</th><th>Main settings and blocks</th></tr></thead>
+  <tbody>
+    <tr><td>Image banner</td><td>A full-width image with a heading and buttons.</td><td>Image, Height, Image darkness, White text, Horizontal alignment, Vertical position, Show scroll indicator. Blocks: Small label, Heading, Text, Buttons.</td></tr>
+    <tr><td>Scrolling text</td><td>A line of short messages that scrolls across the screen.</td><td>Speed (seconds per loop). Blocks: Text. The scrolling stops for customers who have turned on reduced motion.</td></tr>
+    <tr><td>Collection list</td><td>Large tiles that link to your collections.</td><td>Small label, Heading, Columns on desktop. Blocks: Collection, with Custom title and Custom image.</td></tr>
+    <tr><td>Featured collection</td><td>A grid of products from one collection.</td><td>Collection, Products to show, Columns on desktop, Show 'View all' link.</td></tr>
+    <tr><td>Featured product</td><td>One product with its images and buy buttons.</td><td>Blocks: Vendor, Title, Price, Text, Buy buttons, Custom Liquid, and app blocks.</td></tr>
+    <tr><td>Image with text</td><td>An image next to a heading, text and link.</td><td>Image, Image on the other side, Link label, Link. Blocks: Number, to show figures such as years of experience.</td></tr>
+    <tr><td>Multicolumn</td><td>Columns with an icon or image, a title and text.</td><td>Columns on desktop. Blocks: Column, with Icon, Image (replaces icon), Title, Text.</td></tr>
+    <tr><td>Rich text</td><td>A heading and text, centered.</td><td>Heading and text.</td></tr>
+    <tr><td>Email signup</td><td>A newsletter signup form. Emails are saved to your customer list.</td><td>Small label, Heading, Text, Dark background.</td></tr>
+    <tr><td>Related products</td><td>Products that Shopify recommends based on the product being viewed.</td><td>Maximum products, Columns on desktop.</td></tr>
+    <tr><td>Custom Liquid</td><td>Add your own Liquid, HTML or embed code.</td><td>Custom Liquid.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="product">Product pages</h2>
+<p>The <span class="ui">Product information</span> section is built from blocks you can reorder or remove:</p>
+<table>
+  <thead><tr><th>Block</th><th>Settings</th></tr></thead>
+  <tbody>
+    <tr><td>Title, Vendor, Price</td><td>The price shows the sale price and the original price when a product has a compare-at price, and unit prices when you have set them.</td></tr>
+    <tr><td>Description &amp; shipping</td><td>Open description by default; Shipping &amp; returns text.</td></tr>
+    <tr><td>Text</td><td>A short line of text, for example delivery information.</td></tr>
+    <tr><td>Buy buttons</td><td>Show quantity selector; Show dynamic checkout buttons; Show recipient form for gift cards; Show pickup availability; Show 'Order on WhatsApp' button.</td></tr>
+    <tr><td>Complementary products</td><td>Heading; Maximum products. Shows products you pair with this one.</td></tr>
+    <tr><td>Custom Liquid</td><td>Add your own code to the product page.</td></tr>
+    <tr><td>Apps</td><td>App blocks from apps you have installed, such as product reviews.</td></tr>
+  </tbody>
+</table>
+<h3>Variants and sold-out items</h3>
+<p>Customers choose options such as size and color with buttons. When the chosen combination is sold out, the buy button changes to <span class="ui">Sold out</span>. Sold-out products also get a <span class="ui">Sold out</span> badge on product cards.</p>
+<h3>Complementary products</h3>
+<p>Choose which products go well together in the free Shopify <span class="ui">Search &amp; Discovery</span> app, under <span class="ui">Product recommendations</span>. The block stays hidden for products with no complementary products.</p>
+<h3>Pickup availability</h3>
+<p>To show whether a product can be picked up in store, turn on local pickup for your location in <span class="ui">Settings &gt; Shipping and delivery</span>.</p>
+<h3>Gift cards</h3>
+<p>For gift card products, the recipient form lets customers send the gift card to someone else by email with a message. Your customers' gift card pages use the theme's design.</p>
+
+<h2 id="collection">Collections and filters</h2>
+<p>The <span class="ui">Collection products</span> section has <span class="ui">Show collection description</span>, <span class="ui">Products per page</span> and <span class="ui">Columns on desktop</span>.</p>
+<p>Customers can filter products (for example by availability, price, size or color) and sort them on collection pages and search results. Choose which filters appear in the free Shopify <span class="ui">Search &amp; Discovery</span> app, under <span class="ui">Filters</span>. On mobile, filters open in a panel.</p>
+
+<h2 id="cart">Cart</h2>
+<p>When a customer adds a product, the cart drawer slides in from the side, or the customer goes to the cart page, depending on <span class="ui">When a product is added to the cart</span> in <span class="ui">Theme settings &gt; Products</span>.</p>
+<p>The cart shows discounts, a note about taxes and shipping, and dynamic checkout buttons such as Shop Pay. On the cart page, turn on <span class="ui">Show order note</span> to let customers leave a note.</p>
+
+<h2 id="footer">Footer</h2>
+<table>
+  <thead><tr><th>Setting or block</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Show large brand name / Large brand text</td><td>Shows your brand name in large letters at the bottom of the page.</td></tr>
+    <tr><td>Show payment icons</td><td>Shows the payment methods your store accepts.</td></tr>
+    <tr><td>Show country/region selector, Show language selector</td><td>Lets customers change country, currency and language.</td></tr>
+    <tr><td>Show floating WhatsApp button</td><td>Shows a WhatsApp chat button in the corner of every page. Needs a <span class="ui">WhatsApp number</span> in Theme settings.</td></tr>
+    <tr><td>Menu block</td><td>A heading and a menu, for example your policies.</td></tr>
+    <tr><td>Text block</td><td>A heading and text, for example your address.</td></tr>
+    <tr><td>Social links block</td><td>Icons for the social media links in Theme settings.</td></tr>
+    <tr><td>Follow on Shop block</td><td>A button that lets customers follow your store in the Shop app. It appears only when Shop Pay is turned on.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="other">Other pages</h2>
+<ul>
+  <li><strong>Blog and articles:</strong> the <span class="ui">Blog posts</span> and <span class="ui">Blog post</span> sections show your articles with their featured images.</li>
+  <li><strong>Contact page:</strong> create a page and choose the <span class="ui">page.contact</span> template. It shows a contact form; messages go to your store email.</li>
+  <li><strong>Search results, 404 page, password page</strong> and <strong>customer account pages</strong> all use the theme's design.</li>
+</ul>
+
+<h2 id="rtl">Right-to-left languages</h2>
+<p>With <span class="ui">Text direction</span> set to <span class="ui">Automatic (by language)</span>, the whole layout flips to right-to-left when the store language is Kurdish (Sorani), Arabic, Persian or Hebrew. Choose <span class="ui">Right to left</span> to always use right-to-left.</p>
+
+<h2 id="faq">FAQ</h2>
+<details><summary>Why don't I see the demo store images?</summary><p>Shopify does not copy images when you add a theme. Upload your own images in the theme editor. Sections show a placeholder until you add one.</p></details>
+<details><summary>My menu has no drop-downs.</summary><p>Drop-downs appear when menu items are nested. In <span class="ui">Online Store &gt; Navigation</span>, drag an item slightly to the right under another item, then save.</p></details>
+<details><summary>Filters don't appear on my collection pages.</summary><p>Install the free Shopify Search &amp; Discovery app and add filters under <span class="ui">Filters</span>. Filters only show when the products in the collection have values for them.</p></details>
+<details><summary>The complementary products block is empty.</summary><p>Add complementary products for that product in the Search &amp; Discovery app. The block is hidden until you do.</p></details>
+<details><summary>How do I show a sale price?</summary><p>In the product's variant, enter a <span class="ui">Compare-at price</span> higher than the price. Product cards and the product page then show both prices and a sale badge.</p></details>
+<details><summary>How do I change the WhatsApp number?</summary><p>Go to <span class="ui">Theme settings &gt; Social media &gt; WhatsApp number</span>. Use international format without the plus sign.</p></details>
+<details><summary>The social icons don't show in the footer.</summary><p>Add at least one link in <span class="ui">Theme settings &gt; Social media</span>. The block hides itself when no links are filled in.</p></details>
+<details><summary>Can I use the theme in Kurdish or Arabic?</summary><p>Yes. Add the language in <span class="ui">Settings &gt; Languages</span>. With <span class="ui">Text direction</span> on <span class="ui">Automatic (by language)</span>, the layout switches to right-to-left.</p></details>
+<details><summary>How do I update the theme to a new version?</summary><p>When an update is available, Shopify shows it in <span class="ui">Online Store &gt; Themes</span>. Updating adds a new copy of the theme with your settings, so you can check it before you publish.</p></details>
+
+<h2 id="code">Editing theme code</h2>
+<div class="note"><strong>Duplicate your theme first</strong>Before you edit any code, go to <span class="ui">Online Store &gt; Themes</span>, click the three dots next to your theme and choose <span class="ui">Duplicate</span>. Edit the copy, so you can go back if something goes wrong.</div>
+<p>Changes to theme code are not covered by our support, and theme updates do not keep them. For custom changes, we suggest hiring a <a href="https://www.shopify.com/partners/directory">Shopify Partner</a>. The <span class="ui">Custom Liquid</span> section and block let you add small pieces of code without editing theme files.</p>
+
+<h2 id="support">Support policy</h2>
+<p>We fix bugs in the theme and answer your questions about its settings and features. Contact us through the <a href="support.html">support form</a>. We aim to reply within two business days.</p>
+<p>Our support covers:</p>
+<ul>
+  <li>Bugs in the theme's own code.</li>
+  <li>Questions about theme settings, sections and blocks.</li>
+  <li>Help setting up the features described in this guide.</li>
+</ul>
+<p>Our support does not cover changes to theme code, third-party apps, or custom design work.</p>
+
+<h2 id="releases">Release notes</h2>
+<h3>1.0.0</h3>
+<ul>
+  <li>First release: header with drop-down menus and search suggestions, cart drawer, filters and sorting, product page with variant buttons, pickup availability and complementary products, gift card recipient form, right-to-left support, and 11 homepage sections.</li>
+</ul>
+</main>
+</div>
+
+<footer class="bottom">Bazar theme for Shopify · <a href="support.html">Support</a></footer>
+</body>
+</html>
